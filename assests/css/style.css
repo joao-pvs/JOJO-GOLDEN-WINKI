@@ -1,0 +1,15 @@
+
+body{
+    background-color: white;
+ header{
+       background:linear-gradient(  #935ac2,rgb(79, 155, 255),#ff76fa);
+        border-bottom: 3px solid rgb(255, 166, 0);}
+   
+}
+.container-fluid{
+   background-color:;
+}
+
+#carouselExampleInterval{
+    padding: 30px;
+}
