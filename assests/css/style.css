@@ -1,15 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&display=swap');
+
 
 body{
     background-color: white;
  header{
-       background:linear-gradient(  #935ac2,rgb(79, 155, 255),#ff76fa);
+       background:linear-gradient(rgb(79, 155, 255),  #935ac2,#ff76fa);
         border-bottom: 3px solid rgb(255, 166, 0);}
    
 }
 .container-fluid{
    background-color:;
+   
 }
 
 #carouselExampleInterval{
     padding: 30px;
 }
+
+
+
+.sinopse{
+    font-family: "Libre Caslon Condensed", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  
+    h1,p{
+        color: black;
+    }
+    p{
+        font-size: larger;
+    }
+}
+
+.time{
+    color: black;
+    font-family: "Libre Caslon Condensed", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+.card-body{
+    
+    background-color: #fff;
+    color: black;
+}
+.time,h1{
+    padding: 20px;
+}
+.row{
+    color: black;
+    padding: 90px;
+}
+
+<h1 class="time">LINHA DO TEMPO</h1>
+
+<div class="row" style="height: 300px; ">
+  <div class="col align-self-start">
+    <p>ola</p>
+  </div>
+  <div class="col align-self-center">
+    <p>ola</p>
+  </div>
+  <div class="col align-self-end">
+    <p>ola</p>
+  </div>
+</div>
