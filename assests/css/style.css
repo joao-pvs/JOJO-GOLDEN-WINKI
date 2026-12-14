@@ -2,12 +2,20 @@
 
 
 body{
-    background-color: white;
- header{
-       background:linear-gradient(rgb(79, 155, 255),  #935ac2,#ff76fa);
-        border-bottom: 3px solid rgb(255, 166, 0);}
-   
+  background-color: white;}
+header {
+  background:
+    radial-gradient(circle at 15% 50%, #7130a5 0%, transparent 35%), linear-gradient(120deg, #160923, #35104f, #641c78);
+
+    padding: 22px 35px;
+    border-bottom: 4px solid #e5b54b;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5), 0 3px 15px rgba(190, 75, 255, 0.25);
+    position: relative;
+    overflow: hidden;
 }
+
+
 .container-fluid{
    background-color:;
    
@@ -52,18 +60,18 @@ body{
 .row{
     color: black;
     padding: 90px;
+        min-height: 450px;
+}
+.card-row {
+    max-width: 540px;
+    margin: 15px;
+    display: flex;
+    flex-direction: row;
+}
+.card-img-start {
+    width: 120px;
+    object-fit: cover;
 }
 
-<h1 class="time">LINHA DO TEMPO</h1>
 
-<div class="row" style="height: 300px; ">
-  <div class="col align-self-start">
-    <p>ola</p>
-  </div>
-  <div class="col align-self-center">
-    <p>ola</p>
-  </div>
-  <div class="col align-self-end">
-    <p>ola</p>
-  </div>
-</div>
+
