@@ -1,18 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
 
+html{
+    scroll-behavior: smooth;
+}
 
 body{
-  background-color: white;}
+  }
 header {
   background:
     radial-gradient(circle at 15% 50%, #7130a5 0%, transparent 35%), linear-gradient(120deg, #160923, #35104f, #641c78);
 
     padding: 22px 35px;
-    border-bottom: 4px solid #e5b54b;
+    border-bottom: 2px solid #bb4d75;
 
     box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5), 0 3px 15px rgba(190, 75, 255, 0.25);
     position: relative;
     overflow: hidden;
+    
 }
 
 
@@ -23,40 +27,42 @@ header {
 
 #carouselExampleInterval{
     padding: 30px;
+    ;
 }
 
 
 
 .sinopse{
-    font-family: "Libre Caslon Condensed", serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
   font-style: normal;
-  
+    font-size: larger;
+
+
     h1,p{
-        color: black;
+        color: white;
+             
     }
     p{
         font-size: larger;
+        
     }
 }
 
 .time{
-    color: black;
-    font-family: "Libre Caslon Condensed", serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+    font-family: "Bebas Neue", sans-serif;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    
 }
 
 .card-body{
+    background-color: black;
+    color: white;
     
-    background-color: #fff;
-    color: black;
 }
-.time,h1{
-    padding: 20px;
-}
+
 .row{
     color: black;
     padding: 90px;
@@ -74,4 +80,25 @@ header {
 }
 
 
+.container{
+    margin-top:100px ;
+    margin-bottom:100px ;
+    background:radial-gradient(circle at 15% 50%, #7130a5 0%, transparent 35%), linear-gradient(120deg, #160923, #35104f, #641c78);
+    border-radius: 20px;  
+    border:#bb4d75;
+}
 
+footer  {
+      font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: larger;
+
+    background:  radial-gradient(circle at 15% 50%, #7130a5 0%, transparent 35%), linear-gradient(120deg, #160923, #35104f, #641c78) ;
+    border-top: 3px solid #bb4d75 ;
+    text-align: center;
+    padding: 20px;
+    
+    
+    
+}
