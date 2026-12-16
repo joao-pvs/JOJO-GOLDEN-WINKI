@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+#lista-resultados{
+      font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+    font-size: large;
+    text-align: center;
+    border: 2px solid;
+    border-color: #641c78;
+    border-radius: 10px;
+    margin-top:20px;
+    margin-bottom: 20px;
+}
